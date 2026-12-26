@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="265" viewBox="0 0 960 265" role="img" aria-labelledby="title desc">
+<title id="title">Mohd Faizan — Independent Developer</title><desc id="desc">Web applications, Android and business software</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1423"/><stop offset="1" stop-color="#12363b"/></linearGradient><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" stroke="#92B9C0" stroke-width=".6" fill="none" opacity=".13"/></pattern></defs>
+<rect width="960" height="265" rx="18" fill="url(#bg)"/><rect width="960" height="265" rx="18" fill="url(#grid)"/>
+<path d="M0 18Q0 0 18 0H960" stroke="#61D9C6" stroke-width="3" opacity=".75" fill="none"/>
+<g fill="none" stroke="#63D8C8" stroke-width="1.7" opacity=".4"><path d="M735 45h178v174H735z"/><path d="M758 68h132v128H758z"/><path d="M781 91h86v82H781z"/><path d="M735 45l46 46m132-46-46 46m46 128-46-46m-132 46 46-46"/></g>
+<g fill="none" stroke="#B5FEED" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M815 117l-13 15 13 15m17-30 13 15-13 15"/><path d="M827 112l-7 40" opacity=".75"/></g>
+<text x="54" y="58" font-family="system-ui, sans-serif" font-size="15" letter-spacing="3" font-weight="600" fill="#84DFCE">BUILDING PRACTICAL DIGITAL PRODUCTS</text>
+<text x="50" y="125" font-family="system-ui, sans-serif" font-size="55" font-weight="750" fill="#F5FAFC">Mohd Faizan</text>
+<text x="54" y="162" font-family="system-ui, sans-serif" font-size="19" fill="#C2DAE0">Independent developer · Web · Android · ERP</text>
+<rect x="54" y="193" width="201" height="33" rx="16.5" fill="#1C4847" stroke="#6FE1C9" stroke-opacity=".55"/><circle cx="73" cy="209.5" r="4" fill="#7EF2BE"/><text x="86" y="214.5" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#BFF7E7">Open to opportunities</text>
+</svg>
