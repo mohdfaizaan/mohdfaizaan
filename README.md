@@ -4,6 +4,8 @@ I'm an independent developer interested in the everyday problems that good softw
 
 **Open to junior developer roles, freelance projects and collaborations.**
 
+[Connect on LinkedIn ↗](https://www.linkedin.com/in/mohd-faizan-003a63448/) · [Browse GitHub projects ↗](https://github.com/mohdfaizaan?tab=repositories)
+
 ## Selected work
 
 ### 01 · Business software
