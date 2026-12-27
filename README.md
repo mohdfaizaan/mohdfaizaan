@@ -1,53 +1,47 @@
-<div align="center">
-  <img src="./assets/portfolio-banner.svg" alt="Mohd Faizan — Independent developer, open to opportunities" width="100%" />
-</div>
+![Mohd Faizan. Software for everyday work. Independent developer focused on web applications, Android and business systems.](./assets/portfolio-banner.svg)
 
-### About me
+I'm an independent developer interested in the everyday problems that good software can solve: keeping business records organized, making a mobile app easier to use, and turning a design into a working interface.
 
-I'm an independent developer building practical web applications, Android apps and business software. I enjoy creating clean interfaces, solving real workflow problems and turning ideas into usable products.
+**Open to junior developer roles, freelance projects and collaborations.**
 
-**Open to junior developer opportunities, freelance projects and collaborative work.**
+## Selected work
 
----
+### 01 · Business software
 
-## Featured projects
+**[Realtech Fab ERP](https://github.com/mohdfaizaan/realtechfab-erp)** · C# / WPF / SQL
 
-| Project | What I built | Technologies |
-| :--- | :--- | :--- |
-| [**Realtech Fab ERP** ↗](https://github.com/mohdfaizaan/realtechfab-erp) | Desktop business workflows for accounting, fabrication estimates and document generation. Public case study; production code private. | C# · WPF · SQL |
-| [**inbafza Watch** ↗](https://github.com/mohdfaizaan/inbafza-watch) | Original responsive watch showcase with interactive collection, image inspection, keyboard navigation and local assets. | HTML · CSS · JavaScript |
-| [**RentNest** ↗](https://github.com/mohdfaizaan/rentnest-app) | Mobile rental search, owner listing and moderation workflows. Public case study. | React Native · TypeScript · Supabase |
-| [**Arabic Learning App** ↗](https://github.com/mohdfaizaan/arabic-learning-app) | Interactive vocabulary and lesson activities with audio-assisted practice. Public case study. | Expo · React Native · TypeScript |
-| [**Hoode Connect** ↗](https://github.com/mohdfaizaan/hoode_build_spec) | Responsive neighbourhood hub prototype with accessible dialogs, sample events and community information. | React · TypeScript · Tailwind CSS |
-| [**Alunexa web concept** ↗](https://github.com/mohdfaizaan/new-codex) | Interactive architectural web concept with a 3D aluminium monogram, scroll-driven blueprint transition and a no-WebGL fallback. | JavaScript · Three.js |
-| [**Flowers of Quran** ↗](https://github.com/mohdfaizaan/flower-quiz) | Mobile-first educational quiz experience with certificate generation. | HTML · CSS · JavaScript |
+A Windows desktop ERP for aluminium fabrication. The project brings together quotations, measured estimates, accounting, materials, printable documents and local offline workflows.
 
-## Currently building
+[Read the case study →](https://github.com/mohdfaizaan/realtechfab-erp) · In development; production source and customer data are not public.
 
-- **Fabrication ERP** — developing accounting, project operations and reliable local-first workflows.
-- **Community and education apps** — developing mobile experiences with a focus on simplicity, accessibility and clear content.
+### 02 · Web and interaction
 
-## Tech toolkit
+| Project | What to explore |
+| :--- | :--- |
+| [inbafza Watch](https://github.com/mohdfaizaan/inbafza-watch) | Responsive product concept, image inspection, keyboard navigation and motion controls. **Source available** |
+| [Alunexa web concept](https://github.com/mohdfaizaan/new-codex) | Interactive Three.js aluminium monogram, scroll-driven blueprint transition and WebGL fallback. **Source available** |
+| [Hoode Connect](https://github.com/mohdfaizaan/hoode_build_spec) | Neighbourhood frontend prototype, responsive layouts and accessible dialogs. **Source available** |
 
-| Frontend | Mobile | Data & backend | Tools |
-| :--- | :--- | :--- | :--- |
-| HTML, CSS, JavaScript | Kotlin, XML | PostgreSQL | Git, GitHub |
-| React, TypeScript | Android Studio, Expo | Supabase | VS Code, Codex |
-| C#, WPF | React Native | SQL migrations | Windows application packaging |
+### 03 · Mobile and learning
 
-## How I work
+| Project | What to explore |
+| :--- | :--- |
+| [RentNest](https://github.com/mohdfaizaan/rentnest-app) | Rental search, owner listing flows and moderation. React Native, TypeScript and Supabase. **Case study** |
+| [Arabic Learning App](https://github.com/mohdfaizaan/arabic-learning-app) | Vocabulary practice, audio and guided exercises. Expo and TypeScript. **Case study** |
+| [Flowers of Quran](https://github.com/mohdfaizaan/flower-quiz) | Mobile-first educational quiz and PDF certificate generation. HTML, CSS and JavaScript. **Source available** |
 
-- Build for real people and real workflows.
-- Keep interfaces simple, responsive and understandable.
-- Treat credentials, customer data and private implementations responsibly.
-- Test, document and improve projects as I learn.
+## Tools I work with
 
----
+| Area | Technologies |
+| :--- | :--- |
+| Web | JavaScript, TypeScript, React, HTML, CSS |
+| Mobile | Kotlin, XML, React Native, Expo |
+| Desktop | C#, WPF, Windows application packaging |
+| Data | PostgreSQL, Supabase, SQL migrations |
+| Development | Git, GitHub, Android Studio, VS Code |
 
-<div align="center">
+## What I'm working on
 
-**Let's build something useful.**
+My current focus is developing the fabrication ERP and making mobile learning and community projects easier to use. I'm particularly interested in local-first workflows, accessible interfaces and keeping sensitive business data out of public repositories.
 
-[Explore my repositories ↗](https://github.com/mohdfaizaan?tab=repositories)
-
-</div>
+[Browse all repositories →](https://github.com/mohdfaizaan?tab=repositories)
